@@ -1,6 +1,6 @@
 # Can we promise 800 units?
 
-Marketing expects 800 orders. The warehouse counts 1,000 units on the shelf. Before signing the ad budget, I want to know how many of those units we can promise a new customer. Both exercises use fictional data.
+Marketing expects to sell 800 units. The warehouse counts 1,000 units on the shelf. Before signing the ad budget, I want to know how many of those units we can promise a new customer. Both exercises use fictional data.
 
 ## Start with the five-minute query
 
